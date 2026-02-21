@@ -1,0 +1,92 @@
+#root {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 2rem;
+    text-align: center;
+}
+
+.main-page {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+}
+
+.flex {
+    display: flex;
+    align-items: center;
+}
+
+.gap-8 {
+    gap: 8px;
+}
+
+.my-select {
+    min-width: 120px;
+    padding: 10px;
+}
+
+.btn {
+    padding: 10px;
+    min-width: 276px;
+}
+
+.messages {
+    height: 400px;
+    min-width: 350px;
+    max-width: 500px;
+    overflow-y: auto;
+    padding: 16px;
+    border-radius: 12px;
+    background: #f7f7f8;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    scroll-behavior: smooth;
+}
+
+.messages::-webkit-scrollbar {
+    width: 4px;
+}
+
+.messages::-webkit-scrollbar-thumb {
+    background: #ccc;
+    border-radius: 4px;
+}
+
+.left,
+.right {
+    font-size: 14px;
+    line-height: 1.5;
+    padding: 10px 14px;
+    max-width: 75%;
+    border-radius: 16px;
+    word-wrap: break-word;
+    animation: fadeIn 0.2s ease-in;
+}
+
+.left {
+    align-self: flex-start;
+    background: #ffffff;
+    color: #1a1a1a;
+    border: 1px solid #e5e5e5;
+    border-bottom-left-radius: 4px;
+}
+
+.right {
+    align-self: flex-end;
+    background: #3b82f6;
+    color: #ffffff;
+    border-bottom-right-radius: 4px;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(6px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
